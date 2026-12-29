@@ -11,3 +11,8 @@ Run an x402 service? Open an issue and we will read its payment challenge from t
 **Before you post.** Your issue and our answer are public. Do not post keys, secrets or personal data. We answer in order and cannot promise a date.
 
 Run by MIDAX402 (https://midax402.com). We sell the paid check described above, and we also sell other x402 services, so we may compete with you: https://midax402.com/docs/disclosure
+
+## Guides
+
+- [Why the Python x402 client rejects your 402: "Network must be in CAIP-2 format"](./network-name.md)
+- [En español: por qué el cliente x402 de Python rechaza tu 402](./red-mal-escrita.es.md). También puedes abrir tu solicitud en español.
