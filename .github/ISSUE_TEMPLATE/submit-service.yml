@@ -1,0 +1,43 @@
+name: Submit your x402 service
+description: External payment-challenge check for x402 services. Free first answer.
+title: "Service: "
+body:
+  - type: input
+    id: url
+    attributes:
+      label: "Service URL"
+    validations:
+      required: true
+  - type: input
+    id: route
+    attributes:
+      label: "One paid route, and its method (GET or POST)"
+    validations:
+      required: true
+  - type: input
+    id: network
+    attributes:
+      label: "Network where you get paid"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: "What do you want to know?"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: "How did you find us?"
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: "Before you submit"
+      options:
+        - label: "I run this service, or I am submitting it for the person who does."
+          required: true
+        - label: "I understand that this issue and the answer are public."
+          required: true
